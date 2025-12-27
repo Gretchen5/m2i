@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202.69 137.31">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #b59264;
+        stroke-miterlimit: 10;
+        stroke-width: 7px;
+      }
+
+      .cls-2 {
+        fill: #b59264;
+      }
+
+      .cls-2, .cls-3 {
+        stroke-width: 0px;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect class="cls-3" width="202.69" height="137.31"/>
+    <g>
+      <line class="cls-1" x1="31.6" y1="74.1" x2="170.79" y2="74.1"/>
+      <polygon class="cls-2" points="147.6 102.73 142.82 97.6 168.11 74.11 142.82 50.61 147.6 45.48 178.38 74.11 147.6 102.73"/>
+    </g>
+  </g>
+</svg>
